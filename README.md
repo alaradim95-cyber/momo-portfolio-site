@@ -1,6 +1,10 @@
 # Momo Alaradi — Full-Stack Portfolio
 
+[![CI](https://github.com/alaradim95-cyber/momo-portfolio-site/actions/workflows/ci.yml/badge.svg)](https://github.com/alaradim95-cyber/momo-portfolio-site/actions/workflows/ci.yml)
+
 A focused portfolio for Mohamed “Momo” Alaradi, presenting verified work from the SkillsUnion × Tamkeen software-engineering programme.
+
+**Live site:** [momo-alaradi-portfolio.alaradi-m95.chatgpt.site](https://momo-alaradi-portfolio.alaradi-m95.chatgpt.site)
 
 The site leads with [TaskFlow](https://github.com/alaradim95-cyber/taskflow-capstone), a full-stack React, Spring Boot, PostgreSQL, and Docker capstone, then connects it to selected Java, web, mobile, Firebase, and CI/CD projects.
 
@@ -46,5 +50,6 @@ Next.js-compatible React, TypeScript, Tailwind CSS, Vinext, Vite, and Cloudflare
 
 ## Portfolio links
 
+- [Live portfolio](https://momo-alaradi-portfolio.alaradi-m95.chatgpt.site)
 - [GitHub profile](https://github.com/alaradim95-cyber)
 - [TaskFlow capstone](https://github.com/alaradim95-cyber/taskflow-capstone)
